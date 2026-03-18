@@ -36,9 +36,11 @@ The analysis of product categories shows that **bed_bath_table** is the most ord
 Customer distribution is heavily concentrated in major metropolitan areas, with **São Paulo leading at 15.5K customers**, nearly 2.5 times more than **Rio de Janeiro (6.9K)**. Other cities with significant customer presence include **Belo Horizonte (2.8K)**, **Brasília (2.1K)**, **Curitiba (1.5K)**, and **Campinas (1.4K)**. This geographic concentration provides insights for targeted marketing, logistics planning, and regional sales strategies.
 
 ![Orders vs Average Review Score by Month in 2018](graphs/order_vs_reviewscore.png)
+
 Monthly trends in 2018 reveal a peak in orders during **August with 9K orders**, while **July experienced a low of 5.6K orders**. Despite fluctuations in order volume, the average review score remained consistently high, ranging from **3.73 to 4.29**, suggesting stable customer satisfaction. This indicates that operational performance and service quality were maintained even during periods of varying demand.
 
 ![Revenue Distribution by Payment Method](graphs/payment_method.png)
+
 Revenue analysis by payment method shows that **credit cards account for the majority of revenue at 10.88M**, followed by **boleto with 2.39M**, while other methods like vouchers and debit contribute significantly less. This highlights the dominance of digital payment methods in Brazilian e-commerce and suggests opportunities to optimize payment offerings to align with customer preferences.
 
 ## **💡 Business Recommendations**
